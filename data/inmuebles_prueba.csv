@@ -1,0 +1,12 @@
+id_inmueble,id_anuncio,origen,direccion,zona,municipio,barrio,area_m2,estado,lat,lon,precision_coordenadas,fuente_coordenadas
+INM-01,demo:anuncio-001,demo:publicaciones:001,,buenos_aires_el_salvador,medellin,El Salvador,68,OK,6.23673,-75.55972,barrio,Punto ilustrativo para la demostración
+INM-02,demo:anuncio-009,demo:publicaciones:009,,buenos_aires_el_salvador,medellin,El Salvador,76,OK,6.23673,-75.55652,barrio,Punto ilustrativo para la demostración
+INM-03,demo:anuncio-010,demo:publicaciones:010,,buenos_aires_el_salvador,medellin,El Salvador,71,REMODELADA,6.23783,-75.55842,barrio,Punto ilustrativo para la demostración
+INM-04,demo:anuncio-018,demo:publicaciones:018,,buenos_aires_el_salvador,medellin,El Salvador,79,REMODELADA,6.23783,-75.55522,barrio,Punto ilustrativo para la demostración
+INM-05,demo:anuncio-019,demo:publicaciones:019,,buenos_aires_el_salvador,medellin,El Salvador,74,Reformar,6.23893,-75.55712,barrio,Punto ilustrativo para la demostración
+INM-06,demo:anuncio-028,demo:publicaciones:028,,castellana_laureles,medellin,La Castellana,68,OK,6.24342,-75.60331,barrio,Punto ilustrativo para la demostración
+INM-07,demo:anuncio-037,demo:publicaciones:037,,castellana_laureles,medellin,La Castellana,71,REMODELADA,6.24452,-75.60201,barrio,Punto ilustrativo para la demostración
+INM-08,demo:anuncio-046,demo:publicaciones:046,,castellana_laureles,medellin,La Castellana,74,Reformar,6.24562,-75.60071,barrio,Punto ilustrativo para la demostración
+INM-09,demo:anuncio-055,demo:publicaciones:055,,ditaires_itagui,itagui,Ditaires,68,OK,6.17152,-75.63057,barrio,Punto ilustrativo para la demostración
+INM-10,demo:anuncio-064,demo:publicaciones:064,,ditaires_itagui,itagui,Ditaires,71,REMODELADA,6.17262,-75.62927,barrio,Punto ilustrativo para la demostración
+INM-11,demo:anuncio-073,demo:publicaciones:073,,ditaires_itagui,itagui,Ditaires,74,Reformar,6.17372,-75.62797,barrio,Punto ilustrativo para la demostración

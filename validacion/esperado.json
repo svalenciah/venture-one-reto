@@ -1,0 +1,183 @@
+{
+  "_descripcion": "Casos de control de la demostración con datos simulados.",
+  "_tolerancias": {
+    "precio_cop": 1,
+    "coef_variacion": 0.0005,
+    "distancia_m": 5
+  },
+  "inmuebles": {
+    "INM-04": {
+      "mercado": {
+        "estado_referencia": "remodelado",
+        "n": 8,
+        "mediana": 6135000,
+        "promedio": 6007500,
+        "desviacion": 480469,
+        "coef_variacion": 0.08,
+        "confianza": "alta",
+        "comparables": [
+          "demo:publicaciones:010",
+          "demo:publicaciones:011",
+          "demo:publicaciones:012",
+          "demo:publicaciones:013",
+          "demo:publicaciones:014",
+          "demo:publicaciones:015",
+          "demo:publicaciones:016",
+          "demo:publicaciones:017"
+        ]
+      },
+      "calidad_datos_zona": {
+        "anuncios_en_zona": 29,
+        "duplicados_eliminados": 1,
+        "anuncios_unicos": 28,
+        "anuncios_invalidos": {
+          "estado_sin_clasificar": 1
+        },
+        "anuncios_validos": 27
+      },
+      "entorno": {
+        "radio_busqueda_m": 800,
+        "estacion_mas_cercana": {
+          "nombre": "Buenos Aires",
+          "sistema": "tranvia",
+          "distancia_m": 423
+        },
+        "estaciones_en_radio": 3,
+        "equipamientos_en_radio": {
+          "educacion": 32,
+          "salud": 5,
+          "parques": 10,
+          "abastecimiento": 7,
+          "seguridad": 1,
+          "cultura": 0
+        },
+        "aproximado": true
+      },
+      "norma": {
+        "tratamiento_pot": "Consolidación Nivel 2",
+        "codigo_tratamiento": "Z3_CN2_18",
+        "estado": "encontrado"
+      },
+      "datos_faltantes": [
+        "direccion",
+        "coordenadas_exactas",
+        "precios_de_cierre"
+      ]
+    },
+    "INM-06": {
+      "mercado": {
+        "estado_referencia": "habitable",
+        "n": 8,
+        "mediana": 5205000,
+        "promedio": 5205000,
+        "desviacion": 171464,
+        "coef_variacion": 0.0329,
+        "confianza": "alta",
+        "comparables": [
+          "demo:publicaciones:029",
+          "demo:publicaciones:030",
+          "demo:publicaciones:031",
+          "demo:publicaciones:032",
+          "demo:publicaciones:033",
+          "demo:publicaciones:034",
+          "demo:publicaciones:035",
+          "demo:publicaciones:036"
+        ]
+      },
+      "calidad_datos_zona": {
+        "anuncios_en_zona": 29,
+        "duplicados_eliminados": 1,
+        "anuncios_unicos": 28,
+        "anuncios_invalidos": {
+          "estado_sin_clasificar": 1
+        },
+        "anuncios_validos": 27
+      },
+      "entorno": {
+        "radio_busqueda_m": 800,
+        "estacion_mas_cercana": {
+          "nombre": "Santa Lucía",
+          "sistema": "metro",
+          "distancia_m": 1631
+        },
+        "estaciones_en_radio": 0,
+        "equipamientos_en_radio": {
+          "educacion": 31,
+          "salud": 8,
+          "parques": 14,
+          "abastecimiento": 13,
+          "seguridad": 0,
+          "cultura": 5
+        },
+        "aproximado": true
+      },
+      "norma": {
+        "tratamiento_pot": "Consolidación Nivel 1",
+        "codigo_tratamiento": "Z4_CN1_15",
+        "estado": "encontrado"
+      },
+      "datos_faltantes": [
+        "direccion",
+        "coordenadas_exactas",
+        "precios_de_cierre"
+      ]
+    },
+    "INM-09": {
+      "mercado": {
+        "estado_referencia": "habitable",
+        "n": 8,
+        "mediana": 5505000,
+        "promedio": 5505000,
+        "desviacion": 171464,
+        "coef_variacion": 0.0311,
+        "confianza": "alta",
+        "comparables": [
+          "demo:publicaciones:056",
+          "demo:publicaciones:057",
+          "demo:publicaciones:058",
+          "demo:publicaciones:059",
+          "demo:publicaciones:060",
+          "demo:publicaciones:061",
+          "demo:publicaciones:062",
+          "demo:publicaciones:063"
+        ]
+      },
+      "calidad_datos_zona": {
+        "anuncios_en_zona": 29,
+        "duplicados_eliminados": 1,
+        "anuncios_unicos": 28,
+        "anuncios_invalidos": {
+          "estado_sin_clasificar": 1
+        },
+        "anuncios_validos": 27
+      },
+      "entorno": {
+        "radio_busqueda_m": 800,
+        "estacion_mas_cercana": {
+          "nombre": "Estación de Metro de la Estrella",
+          "sistema": "metro",
+          "distancia_m": 2136
+        },
+        "estaciones_en_radio": 0,
+        "equipamientos_en_radio": {
+          "educacion": 13,
+          "salud": 0,
+          "parques": 4,
+          "abastecimiento": 2,
+          "seguridad": 1,
+          "cultura": 1
+        },
+        "aproximado": true
+      },
+      "norma": {
+        "tratamiento_pot": null,
+        "estado": "no_disponible"
+      },
+      "datos_faltantes": [
+        "direccion",
+        "coordenadas_exactas",
+        "precios_de_cierre"
+      ]
+    }
+  }
+}

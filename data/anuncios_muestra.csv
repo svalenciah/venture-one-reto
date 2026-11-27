@@ -1,0 +1,88 @@
+id_anuncio,fuente,fecha,zona,municipio,barrio,area_m2,precio,habitaciones,banos,parqueadero,estado,tipo_precio,origen
+demo:anuncio-001,portal_demo,2026-03-01,buenos_aires_el_salvador,medellin,El Salvador,68,250920000,2,2,1,OK,pedido,demo:publicaciones:001
+demo:anuncio-002,portal_demo,2026-03-02,buenos_aires_el_salvador,medellin,El Salvador,69,321540000,2,2,1,OK,pedido,demo:publicaciones:002
+demo:anuncio-003,portal_demo,2026-03-03,buenos_aires_el_salvador,medellin,El Salvador,70,331100000,2,2,1,OK,pedido,demo:publicaciones:003
+demo:anuncio-004,portal_demo,2026-03-04,buenos_aires_el_salvador,medellin,El Salvador,71,340800000,2,2,1,OK,pedido,demo:publicaciones:004
+demo:anuncio-005,portal_demo,2026-03-05,buenos_aires_el_salvador,medellin,El Salvador,72,350640000,2,2,1,OK,pedido,demo:publicaciones:005
+demo:anuncio-006,portal_demo,2026-03-06,buenos_aires_el_salvador,medellin,El Salvador,73,360620000,2,2,1,OK,pedido,demo:publicaciones:006
+demo:anuncio-007,portal_demo,2026-03-07,buenos_aires_el_salvador,medellin,El Salvador,74,370740000,2,2,1,OK,pedido,demo:publicaciones:007
+demo:anuncio-008,portal_demo,2026-03-08,buenos_aires_el_salvador,medellin,El Salvador,75,381000000,2,2,1,OK,pedido,demo:publicaciones:008
+demo:anuncio-009,portal_demo,2026-03-09,buenos_aires_el_salvador,medellin,El Salvador,76,391400000,2,2,1,OK,pedido,demo:publicaciones:009
+demo:anuncio-010,portal_demo,2026-03-01,buenos_aires_el_salvador,medellin,El Salvador,71,345770000,3,2,1,REMODELADA,pedido,demo:publicaciones:010
+demo:anuncio-011,portal_demo,2026-03-02,buenos_aires_el_salvador,medellin,El Salvador,72,429120000,3,2,1,REMODELADA,pedido,demo:publicaciones:011
+demo:anuncio-012,portal_demo,2026-03-03,buenos_aires_el_salvador,medellin,El Salvador,73,440190000,3,2,1,REMODELADA,pedido,demo:publicaciones:012
+demo:anuncio-013,portal_demo,2026-03-04,buenos_aires_el_salvador,medellin,El Salvador,74,451400000,3,2,1,REMODELADA,pedido,demo:publicaciones:013
+demo:anuncio-014,portal_demo,2026-03-05,buenos_aires_el_salvador,medellin,El Salvador,75,462750000,3,2,1,REMODELADA,pedido,demo:publicaciones:014
+demo:anuncio-015,portal_demo,2026-03-06,buenos_aires_el_salvador,medellin,El Salvador,76,474240000,3,2,1,REMODELADA,pedido,demo:publicaciones:015
+demo:anuncio-016,portal_demo,2026-03-07,buenos_aires_el_salvador,medellin,El Salvador,77,485870000,3,2,1,REMODELADA,pedido,demo:publicaciones:016
+demo:anuncio-017,portal_demo,2026-03-08,buenos_aires_el_salvador,medellin,El Salvador,78,497640000,3,2,1,REMODELADA,pedido,demo:publicaciones:017
+demo:anuncio-018,portal_demo,2026-03-09,buenos_aires_el_salvador,medellin,El Salvador,79,509550000,3,2,1,REMODELADA,pedido,demo:publicaciones:018
+demo:anuncio-019,portal_demo,2026-03-01,buenos_aires_el_salvador,medellin,El Salvador,74,210900000,2,2,1,Reformar,pedido,demo:publicaciones:019
+demo:anuncio-020,portal_demo,2026-03-02,buenos_aires_el_salvador,medellin,El Salvador,75,304500000,2,2,1,Reformar,pedido,demo:publicaciones:020
+demo:anuncio-021,portal_demo,2026-03-03,buenos_aires_el_salvador,medellin,El Salvador,76,313880000,2,2,1,Reformar,pedido,demo:publicaciones:021
+demo:anuncio-022,portal_demo,2026-03-04,buenos_aires_el_salvador,medellin,El Salvador,77,323400000,2,2,1,Reformar,pedido,demo:publicaciones:022
+demo:anuncio-023,portal_demo,2026-03-05,buenos_aires_el_salvador,medellin,El Salvador,78,333060000,2,2,1,Reformar,pedido,demo:publicaciones:023
+demo:anuncio-024,portal_demo,2026-03-06,buenos_aires_el_salvador,medellin,El Salvador,79,342860000,2,2,1,Reformar,pedido,demo:publicaciones:024
+demo:anuncio-025,portal_demo,2026-03-07,buenos_aires_el_salvador,medellin,El Salvador,80,352800000,2,2,1,Reformar,pedido,demo:publicaciones:025
+demo:anuncio-026,portal_demo,2026-03-08,buenos_aires_el_salvador,medellin,El Salvador,81,362880000,2,2,1,Reformar,pedido,demo:publicaciones:026
+demo:anuncio-027,portal_demo,2026-03-09,buenos_aires_el_salvador,medellin,El Salvador,82,373100000,2,2,1,Reformar,pedido,demo:publicaciones:027
+demo:anuncio-028,portal_demo,2026-03-01,castellana_laureles,medellin,La Castellana,68,271320000,2,2,1,OK,pedido,demo:publicaciones:028
+demo:anuncio-029,portal_demo,2026-03-02,castellana_laureles,medellin,La Castellana,69,342240000,2,2,1,OK,pedido,demo:publicaciones:029
+demo:anuncio-030,portal_demo,2026-03-03,castellana_laureles,medellin,La Castellana,70,352100000,2,2,1,OK,pedido,demo:publicaciones:030
+demo:anuncio-031,portal_demo,2026-03-04,castellana_laureles,medellin,La Castellana,71,362100000,2,2,1,OK,pedido,demo:publicaciones:031
+demo:anuncio-032,portal_demo,2026-03-05,castellana_laureles,medellin,La Castellana,72,372240000,2,2,1,OK,pedido,demo:publicaciones:032
+demo:anuncio-033,portal_demo,2026-03-06,castellana_laureles,medellin,La Castellana,73,382520000,2,2,1,OK,pedido,demo:publicaciones:033
+demo:anuncio-034,portal_demo,2026-03-07,castellana_laureles,medellin,La Castellana,74,392940000,2,2,1,OK,pedido,demo:publicaciones:034
+demo:anuncio-035,portal_demo,2026-03-08,castellana_laureles,medellin,La Castellana,75,403500000,2,2,1,OK,pedido,demo:publicaciones:035
+demo:anuncio-036,portal_demo,2026-03-09,castellana_laureles,medellin,La Castellana,76,414200000,2,2,1,OK,pedido,demo:publicaciones:036
+demo:anuncio-037,portal_demo,2026-03-01,castellana_laureles,medellin,La Castellana,71,367070000,3,2,1,REMODELADA,pedido,demo:publicaciones:037
+demo:anuncio-038,portal_demo,2026-03-02,castellana_laureles,medellin,La Castellana,72,450720000,3,2,1,REMODELADA,pedido,demo:publicaciones:038
+demo:anuncio-039,portal_demo,2026-03-03,castellana_laureles,medellin,La Castellana,73,462090000,3,2,1,REMODELADA,pedido,demo:publicaciones:039
+demo:anuncio-040,portal_demo,2026-03-04,castellana_laureles,medellin,La Castellana,74,473600000,3,2,1,REMODELADA,pedido,demo:publicaciones:040
+demo:anuncio-041,portal_demo,2026-03-05,castellana_laureles,medellin,La Castellana,75,485250000,3,2,1,REMODELADA,pedido,demo:publicaciones:041
+demo:anuncio-042,portal_demo,2026-03-06,castellana_laureles,medellin,La Castellana,76,497040000,3,2,1,REMODELADA,pedido,demo:publicaciones:042
+demo:anuncio-043,portal_demo,2026-03-07,castellana_laureles,medellin,La Castellana,77,508970000,3,2,1,REMODELADA,pedido,demo:publicaciones:043
+demo:anuncio-044,portal_demo,2026-03-08,castellana_laureles,medellin,La Castellana,78,521040000,3,2,1,REMODELADA,pedido,demo:publicaciones:044
+demo:anuncio-045,portal_demo,2026-03-09,castellana_laureles,medellin,La Castellana,79,533250000,3,2,1,REMODELADA,pedido,demo:publicaciones:045
+demo:anuncio-046,portal_demo,2026-03-01,castellana_laureles,medellin,La Castellana,74,233100000,2,2,1,Reformar,pedido,demo:publicaciones:046
+demo:anuncio-047,portal_demo,2026-03-02,castellana_laureles,medellin,La Castellana,75,327000000,2,2,1,Reformar,pedido,demo:publicaciones:047
+demo:anuncio-048,portal_demo,2026-03-03,castellana_laureles,medellin,La Castellana,76,336680000,2,2,1,Reformar,pedido,demo:publicaciones:048
+demo:anuncio-049,portal_demo,2026-03-04,castellana_laureles,medellin,La Castellana,77,346500000,2,2,1,Reformar,pedido,demo:publicaciones:049
+demo:anuncio-050,portal_demo,2026-03-05,castellana_laureles,medellin,La Castellana,78,356460000,2,2,1,Reformar,pedido,demo:publicaciones:050
+demo:anuncio-051,portal_demo,2026-03-06,castellana_laureles,medellin,La Castellana,79,366560000,2,2,1,Reformar,pedido,demo:publicaciones:051
+demo:anuncio-052,portal_demo,2026-03-07,castellana_laureles,medellin,La Castellana,80,376800000,2,2,1,Reformar,pedido,demo:publicaciones:052
+demo:anuncio-053,portal_demo,2026-03-08,castellana_laureles,medellin,La Castellana,81,387180000,2,2,1,Reformar,pedido,demo:publicaciones:053
+demo:anuncio-054,portal_demo,2026-03-09,castellana_laureles,medellin,La Castellana,82,397700000,2,2,1,Reformar,pedido,demo:publicaciones:054
+demo:anuncio-055,portal_demo,2026-03-01,ditaires_itagui,itagui,Ditaires,68,291720000,2,2,1,OK,pedido,demo:publicaciones:055
+demo:anuncio-056,portal_demo,2026-03-02,ditaires_itagui,itagui,Ditaires,69,362940000,2,2,1,OK,pedido,demo:publicaciones:056
+demo:anuncio-057,portal_demo,2026-03-03,ditaires_itagui,itagui,Ditaires,70,373100000,2,2,1,OK,pedido,demo:publicaciones:057
+demo:anuncio-058,portal_demo,2026-03-04,ditaires_itagui,itagui,Ditaires,71,383400000,2,2,1,OK,pedido,demo:publicaciones:058
+demo:anuncio-059,portal_demo,2026-03-05,ditaires_itagui,itagui,Ditaires,72,393840000,2,2,1,OK,pedido,demo:publicaciones:059
+demo:anuncio-060,portal_demo,2026-03-06,ditaires_itagui,itagui,Ditaires,73,404420000,2,2,1,OK,pedido,demo:publicaciones:060
+demo:anuncio-061,portal_demo,2026-03-07,ditaires_itagui,itagui,Ditaires,74,415140000,2,2,1,OK,pedido,demo:publicaciones:061
+demo:anuncio-062,portal_demo,2026-03-08,ditaires_itagui,itagui,Ditaires,75,426000000,2,2,1,OK,pedido,demo:publicaciones:062
+demo:anuncio-063,portal_demo,2026-03-09,ditaires_itagui,itagui,Ditaires,76,437000000,2,2,1,OK,pedido,demo:publicaciones:063
+demo:anuncio-064,portal_demo,2026-03-01,ditaires_itagui,itagui,Ditaires,71,388370000,3,2,1,REMODELADA,pedido,demo:publicaciones:064
+demo:anuncio-065,portal_demo,2026-03-02,ditaires_itagui,itagui,Ditaires,72,472320000,3,2,1,REMODELADA,pedido,demo:publicaciones:065
+demo:anuncio-066,portal_demo,2026-03-03,ditaires_itagui,itagui,Ditaires,73,483990000,3,2,1,REMODELADA,pedido,demo:publicaciones:066
+demo:anuncio-067,portal_demo,2026-03-04,ditaires_itagui,itagui,Ditaires,74,495800000,3,2,1,REMODELADA,pedido,demo:publicaciones:067
+demo:anuncio-068,portal_demo,2026-03-05,ditaires_itagui,itagui,Ditaires,75,507750000,3,2,1,REMODELADA,pedido,demo:publicaciones:068
+demo:anuncio-069,portal_demo,2026-03-06,ditaires_itagui,itagui,Ditaires,76,519840000,3,2,1,REMODELADA,pedido,demo:publicaciones:069
+demo:anuncio-070,portal_demo,2026-03-07,ditaires_itagui,itagui,Ditaires,77,532070000,3,2,1,REMODELADA,pedido,demo:publicaciones:070
+demo:anuncio-071,portal_demo,2026-03-08,ditaires_itagui,itagui,Ditaires,78,544440000,3,2,1,REMODELADA,pedido,demo:publicaciones:071
+demo:anuncio-072,portal_demo,2026-03-09,ditaires_itagui,itagui,Ditaires,79,556950000,3,2,1,REMODELADA,pedido,demo:publicaciones:072
+demo:anuncio-073,portal_demo,2026-03-01,ditaires_itagui,itagui,Ditaires,74,255300000,2,2,1,Reformar,pedido,demo:publicaciones:073
+demo:anuncio-074,portal_demo,2026-03-02,ditaires_itagui,itagui,Ditaires,75,349500000,2,2,1,Reformar,pedido,demo:publicaciones:074
+demo:anuncio-075,portal_demo,2026-03-03,ditaires_itagui,itagui,Ditaires,76,359480000,2,2,1,Reformar,pedido,demo:publicaciones:075
+demo:anuncio-076,portal_demo,2026-03-04,ditaires_itagui,itagui,Ditaires,77,369600000,2,2,1,Reformar,pedido,demo:publicaciones:076
+demo:anuncio-077,portal_demo,2026-03-05,ditaires_itagui,itagui,Ditaires,78,379860000,2,2,1,Reformar,pedido,demo:publicaciones:077
+demo:anuncio-078,portal_demo,2026-03-06,ditaires_itagui,itagui,Ditaires,79,390260000,2,2,1,Reformar,pedido,demo:publicaciones:078
+demo:anuncio-079,portal_demo,2026-03-07,ditaires_itagui,itagui,Ditaires,80,400800000,2,2,1,Reformar,pedido,demo:publicaciones:079
+demo:anuncio-080,portal_demo,2026-03-08,ditaires_itagui,itagui,Ditaires,81,411480000,2,2,1,Reformar,pedido,demo:publicaciones:080
+demo:anuncio-081,portal_demo,2026-03-09,ditaires_itagui,itagui,Ditaires,82,422300000,2,2,1,Reformar,pedido,demo:publicaciones:081
+demo:anuncio-001,portal_demo,2026-03-01,buenos_aires_el_salvador,medellin,El Salvador,68,250920000,2,2,1,OK,pedido,demo:duplicado:1
+demo:sin-estado-1,portal_demo,2026-03-01,buenos_aires_el_salvador,medellin,El Salvador,92,250920000,2,2,1,,pedido,demo:sin-estado:1
+demo:anuncio-028,portal_demo,2026-03-01,castellana_laureles,medellin,La Castellana,68,271320000,2,2,1,OK,pedido,demo:duplicado:2
+demo:sin-estado-2,portal_demo,2026-03-01,castellana_laureles,medellin,La Castellana,92,271320000,2,2,1,,pedido,demo:sin-estado:2
+demo:anuncio-055,portal_demo,2026-03-01,ditaires_itagui,itagui,Ditaires,68,291720000,2,2,1,OK,pedido,demo:duplicado:3
+demo:sin-estado-3,portal_demo,2026-03-01,ditaires_itagui,itagui,Ditaires,92,291720000,2,2,1,,pedido,demo:sin-estado:3

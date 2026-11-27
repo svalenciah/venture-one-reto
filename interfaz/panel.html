@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="es-CO">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mercado inmobiliario | Reto Venture One</title>
+<style>/* ESTILOS */</style>
+</head>
+<body>
+<header class="hero">
+  <div class="container">
+    <p class="brand">Reto inmobiliario <span> / </span> Demostración con datos simulados</p>
+    <h1>Mercado inmobiliario</h1>
+    <p>Compara los precios de los inmuebles de prueba y explora su entorno urbano.</p>
+  </div>
+</header>
+<main class="container">
+  <section id="indicadores" class="metrics" aria-label="Calidad de la base"></section>
+  <div class="nav" role="group" aria-label="Vistas">
+    <button data-view="comparativo" type="button" aria-pressed="true">Comparativo</button>
+    <button data-view="mapa" type="button" aria-pressed="false">Mapa</button>
+    <button data-view="catalogo" type="button" aria-pressed="false">Base de anuncios</button>
+  </div>
+  <section id="comparativo" class="card">
+    <div class="section-head">
+      <div>
+        <h2>Inmuebles de prueba</h2>
+        <p>Orden inicial por mayor brecha bajo la mediana por m².</p>
+      </div>
+      <a class="download" href="comparativo.csv" download>Descargar comparativo</a>
+    </div>
+    <div class="filters">
+      <label>Zona<select id="zona-ranking"></select></label>
+      <label>Estado<select id="estado-ranking"></select></label>
+      <label>Confianza<select id="confianza-ranking"></select></label>
+      <label>Resultados<select id="brecha-ranking">
+        <option value="">Todos</option><option value="positiva">Bajo la mediana</option>
+        <option value="no_positiva">En o sobre la mediana</option><option value="sin_referencia">Sin brecha calculada</option>
+      </select></label>
+    </div>
+    <p class="count" id="conteo-ranking" aria-live="polite"></p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr>
+          <th scope="col">Inmueble</th><th scope="col">Estado</th><th scope="col" class="number">Precio (COP)</th>
+          <th scope="col" class="number">Precio/m²</th><th scope="col" class="number">Mediana/m²</th>
+          <th scope="col" class="number">Brecha</th><th scope="col" class="number">Comparables</th>
+          <th scope="col">Confianza</th>
+        </tr></thead>
+        <tbody id="filas-ranking"></tbody>
+      </table>
+    </div>
+    <p class="hint">Una brecha positiva indica un precio por m² inferior a la mediana. Abre el código de un inmueble para consultar su ficha.</p>
+  </section>
+  <section id="mapa" class="card" hidden>
+    <div class="section-head">
+      <div>
+        <h2>Mapa de inmuebles y entorno</h2>
+        <p>Selecciona un inmueble para ver su radio de búsqueda y consultar la ficha.</p>
+      </div>
+      <a class="download" href="https://www.medellin.gov.co/mapgis9/mapa.jsp?aplicacion=41" target="_blank" rel="noopener noreferrer">Abrir MapGIS</a>
+    </div>
+    <div class="map-tools filters">
+      <label>Zona<select id="mapa-zona"></select></label>
+      <label>Inmueble<select id="mapa-inmueble"></select></label>
+      <fieldset class="map-layers">
+        <legend>Capas</legend>
+        <label><input type="checkbox" id="mapa-estaciones" checked> Transporte</label>
+        <label><input type="checkbox" id="mapa-equipamientos" checked> Equipamientos</label>
+        <label><input type="checkbox" id="mapa-pot" checked> POT</label>
+      </fieldset>
+    </div>
+    <div class="map-frame">
+      <canvas id="mapa-lienzo" aria-label="Mapa de inmuebles, estaciones, equipamientos y tratamientos urbanísticos">
+        Usa los selectores de zona e inmueble para consultar los datos del mapa.
+      </canvas>
+      <div class="map-zoom" role="group" aria-label="Controles de escala">
+        <button type="button" id="mapa-acercar" aria-label="Acercar">+</button>
+        <button type="button" id="mapa-alejar" aria-label="Alejar">−</button>
+        <button type="button" id="mapa-reiniciar">Centrar</button>
+      </div>
+    </div>
+    <ul class="map-legend" aria-label="Leyenda del mapa">
+      <li class="map-key map-key-home">Inmuebles</li>
+      <li class="map-key"><canvas id="mapa-icono-estacion" width="16" height="16" aria-hidden="true"></canvas> Estaciones</li>
+      <li class="map-key"><canvas id="mapa-icono-equipamiento" width="16" height="16" aria-hidden="true"></canvas> Equipamientos</li>
+      <li class="map-key map-key-radius">Radio de búsqueda</li>
+      <li class="map-key map-key-pot" id="mapa-leyenda-pot">Polígonos del POT</li>
+    </ul>
+    <div class="map-summary">
+      <p id="mapa-seleccion" aria-live="polite"></p>
+      <button type="button" id="mapa-abrir-ficha" class="download" disabled>Abrir ficha</button>
+      <a href="https://www.openstreetmap.org/#map=12/6.222/-75.583" id="mapa-calles" target="_blank" rel="noopener noreferrer">Ver calles en OpenStreetMap</a>
+    </div>
+    <p class="hint" id="mapa-fuente"></p>
+  </section>
+  <section id="catalogo" class="card" hidden>
+    <div class="section-head">
+      <div>
+        <h2>Base depurada de anuncios</h2>
+        <p id="resumen-exclusiones"></p>
+      </div>
+      <a class="download" href="anuncios_limpios.csv" download>Descargar base depurada</a>
+    </div>
+    <div class="filters">
+      <label>Buscar<input type="search" id="buscar-anuncio" placeholder="Barrio, fuente, ID u origen"></label>
+      <label>Zona<select id="zona-anuncio"></select></label>
+      <label>Estado<select id="estado-anuncio"></select></label>
+      <label>Uso como comparable<select id="validez-anuncio">
+        <option value="">Todos</option><option value="si">Aptos</option><option value="no">Excluidos</option>
+      </select></label>
+    </div>
+    <p class="count" id="conteo-anuncios" aria-live="polite"></p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr>
+          <th scope="col">Ubicación</th><th scope="col">Fuente e ID</th><th scope="col">Estado</th>
+          <th scope="col" class="number">Área</th><th scope="col" class="number">Precio (COP)</th>
+          <th scope="col" class="number">Precio/m²</th><th scope="col">Validez</th><th scope="col">Origen</th>
+        </tr></thead>
+        <tbody id="filas-anuncios"></tbody>
+      </table>
+    </div>
+  </section>
+  <details class="card methodology">
+    <summary>Metodología y fuentes</summary>
+    <div id="metodologia"></div>
+  </details>
+</main>
+<footer class="container">Anuncios y ubicaciones simulados para esta demostración · Datos geográficos © colaboradores de OpenStreetMap (ODbL)</footer>
+<dialog id="ficha" aria-labelledby="titulo-ficha">
+  <div class="dialog-shell">
+    <div class="dialog-head">
+      <div><p class="eyebrow">Ficha de mercado y entorno</p><h2 id="titulo-ficha"></h2></div>
+      <form method="dialog"><button class="download" type="submit">Cerrar</button></form>
+    </div>
+    <div id="contenido-ficha"></div>
+  </div>
+</dialog>
+<script type="application/json" id="datos">/* DATOS */</script>
+<script>/* PANEL */</script>
+<script>/* MAPA */</script>
+</body>
+</html>

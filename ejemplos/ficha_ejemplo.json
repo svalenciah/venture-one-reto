@@ -1,0 +1,163 @@
+{
+  "id_inmueble": "INM-04",
+  "inmueble": {
+    "direccion": null,
+    "barrio": "El Salvador",
+    "municipio": "medellin",
+    "zona": "buenos_aires_el_salvador",
+    "area_m2": 79.0,
+    "estado_texto": "REMODELADA",
+    "estado": "remodelado",
+    "coordenadas": {
+      "lat": 6.23783,
+      "lon": -75.55522,
+      "precision": "barrio",
+      "fuente": "Punto ilustrativo para la demostración"
+    }
+  },
+  "mercado": {
+    "estado_referencia": "remodelado",
+    "precio_m2": {
+      "n": 8,
+      "mediana": 6135000,
+      "promedio": 6007500,
+      "minimo": 4870000,
+      "maximo": 6380000,
+      "desviacion": 480469,
+      "coef_variacion": 0.08
+    },
+    "confianza": {
+      "nivel": "alta",
+      "motivo": "8 comparables (mínimo 5) y coeficiente de variación 8.00% (máximo 15%)"
+    },
+    "comparables": [
+      {
+        "origen": "demo:publicaciones:010",
+        "id_anuncio": "demo:anuncio-010",
+        "fuente": "portal_demo",
+        "area_m2": 71.0,
+        "precio": 345770000,
+        "precio_m2": 4870000
+      },
+      {
+        "origen": "demo:publicaciones:011",
+        "id_anuncio": "demo:anuncio-011",
+        "fuente": "portal_demo",
+        "area_m2": 72.0,
+        "precio": 429120000,
+        "precio_m2": 5960000
+      },
+      {
+        "origen": "demo:publicaciones:012",
+        "id_anuncio": "demo:anuncio-012",
+        "fuente": "portal_demo",
+        "area_m2": 73.0,
+        "precio": 440190000,
+        "precio_m2": 6030000
+      },
+      {
+        "origen": "demo:publicaciones:013",
+        "id_anuncio": "demo:anuncio-013",
+        "fuente": "portal_demo",
+        "area_m2": 74.0,
+        "precio": 451400000,
+        "precio_m2": 6100000
+      },
+      {
+        "origen": "demo:publicaciones:014",
+        "id_anuncio": "demo:anuncio-014",
+        "fuente": "portal_demo",
+        "area_m2": 75.0,
+        "precio": 462750000,
+        "precio_m2": 6170000
+      },
+      {
+        "origen": "demo:publicaciones:015",
+        "id_anuncio": "demo:anuncio-015",
+        "fuente": "portal_demo",
+        "area_m2": 76.0,
+        "precio": 474240000,
+        "precio_m2": 6240000
+      },
+      {
+        "origen": "demo:publicaciones:016",
+        "id_anuncio": "demo:anuncio-016",
+        "fuente": "portal_demo",
+        "area_m2": 77.0,
+        "precio": 485870000,
+        "precio_m2": 6310000
+      },
+      {
+        "origen": "demo:publicaciones:017",
+        "id_anuncio": "demo:anuncio-017",
+        "fuente": "portal_demo",
+        "area_m2": 78.0,
+        "precio": 497640000,
+        "precio_m2": 6380000
+      }
+    ],
+    "precio_m2_por_estado_en_zona": {
+      "remodelado": {
+        "n": 8,
+        "mediana": 6135000
+      },
+      "habitable": {
+        "n": 9,
+        "mediana": 4870000
+      },
+      "por_remodelar": {
+        "n": 9,
+        "mediana": 4270000
+      }
+    }
+  },
+  "calidad_datos_zona": {
+    "anuncios_en_zona": 29,
+    "duplicados_eliminados": 1,
+    "anuncios_unicos": 28,
+    "anuncios_invalidos": {
+      "estado_sin_clasificar": 1
+    },
+    "anuncios_validos": 27
+  },
+  "entorno": {
+    "radio_busqueda_m": 800,
+    "estacion_mas_cercana": {
+      "nombre": "Buenos Aires",
+      "sistema": "tranvia",
+      "distancia_m": 423
+    },
+    "estaciones_en_radio": 3,
+    "equipamientos_en_radio": {
+      "educacion": 32,
+      "salud": 5,
+      "parques": 10,
+      "abastecimiento": 7,
+      "seguridad": 1,
+      "cultura": 0
+    },
+    "aproximado": true
+  },
+  "norma": {
+    "tratamiento_pot": "Consolidación Nivel 2",
+    "codigo_tratamiento": "Z3_CN2_18",
+    "estado": "encontrado",
+    "motivo": ""
+  },
+  "datos_faltantes": [
+    "direccion",
+    "coordenadas_exactas",
+    "precios_de_cierre"
+  ],
+  "metadatos": {
+    "version_parametros": "1.0",
+    "fecha_generacion": "2026-11-27",
+    "fecha_capas_osm": "2026-11-13T23:03:06Z",
+    "fuentes": [
+      "data/anuncios_muestra.csv",
+      "OpenStreetMap (ODbL)",
+      "data/geo/pot_tratamientos.geojson",
+      "https://portalidem.metropol.gov.co/server/rest/services/DISTRITO_MEDELLIN_POT/MapServer/5"
+    ]
+  }
+}
